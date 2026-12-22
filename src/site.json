@@ -1,7 +1,8 @@
 {
   "name": "GoTravel Indonesia",
   "legal_name": "[Nama PT]",
-  "domain": "https://gotravel.example",
+  "preview": true,
+  "domain": "https://ptpunyapeluangstudio-arch.github.io/gotravel-indonesia",
   "whatsapp": "6280000000000",
   "phone": "+62 800 0000 0000",
   "email": "info@gotravel.example",

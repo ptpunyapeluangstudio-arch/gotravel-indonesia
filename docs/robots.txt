@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ptpunyapeluangstudio-arch.github.io/gotravel-indonesia/sitemap.xml

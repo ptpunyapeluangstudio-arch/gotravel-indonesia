@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the static site in public/ from the content in src/.
+"""Builds the static site in docs/ from the content in src/.
 
 Usage: python3 build.py   (standard library only)
 
@@ -14,12 +14,13 @@ import json
 import re
 from html import escape
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).parent
-SRC, OUT = ROOT / 'src', ROOT / 'public'
+SRC, OUT = ROOT / 'src', ROOT / 'docs'
 INFO = json.loads((SRC / 'site.json').read_text())
 SITE = INFO['domain']
+BASE = urlsplit(SITE).path  # '/gotravel-indonesia' on GitHub Pages, empty on an own domain
 WHATSAPP = f"https://wa.me/{INFO['whatsapp']}"
 VERSION = '1'  # raise after every change to the CSS, JS or icons
 
@@ -272,6 +273,12 @@ def tour_page(tour):
 
 # ---------- Output ----------
 
+def add_base(html):
+    """Puts BASE in front of every address on this site that starts with a slash."""
+    html = re.sub(r'(\b(?:href|src|action)=")/(?!/)', rf'\g<1>{BASE}/', html)
+    return re.sub(r'srcset="[^"]*"', lambda m: re.sub(r'(?<=[" ])/', f'{BASE}/', m[0]), html)
+
+
 LAYOUT = (SRC / 'layout.html').read_text()
 WRITTEN = []
 
@@ -282,7 +289,8 @@ def write(url, title, description, body, data=(), filename='index.html'):
     graph = json.dumps({'@context': 'https://schema.org', '@graph': list(data)}, ensure_ascii=False, indent=1) if data else ''
     values = {
         'title': escape(title), 'description': escape(description), 'canonical': SITE + url, 'body': body,
-        'version': VERSION, 'data': f'<script type="application/ld+json">\n{graph}\n</script>' if graph else '',
+        'version': VERSION, 'robots': '<meta name="robots" content="noindex">' if INFO['preview'] else '',
+        'data': f'<script type="application/ld+json">\n{graph}\n</script>' if graph else '',
     }
     html = re.sub(r'\[\[(\w+)\]\]', lambda m: values[m[1]], LAYOUT)
     section = '/' + url.strip('/').split('/')[0] + '/'
@@ -290,7 +298,7 @@ def write(url, title, description, body, data=(), filename='index.html'):
     html = html.replace(f'<li><a href="{section}" data-nav>', f'<li><a href="{section}" aria-current="{current}">').replace(' data-nav>', '>')
     target = OUT / filename if filename != 'index.html' else OUT / url.strip('/') / filename
     target.parent.mkdir(parents=True, exist_ok=True)
-    lines = (line.rstrip() for line in expand(html).split('\n'))
+    lines = (line.rstrip() for line in add_base(expand(html)).split('\n'))
     target.write_text('\n'.join(lines))
     if filename == 'index.html':
         WRITTEN.append(url)
