@@ -1,0 +1,18 @@
+[
+  {
+    "@type": "TravelAgency",
+    "@id": "{{site domain}}/#organization",
+    "name": "{{site name}}",
+    "url": "{{site domain}}/",
+    "logo": "{{site domain}}/assets/img/apple-touch-icon.png",
+    "image": "{{site domain}}/assets/img/og.jpg",
+    "description": "Tailor-made tours in Java, Bali, Lombok, Komodo and Raja Ampat."
+  },
+  {
+    "@type": "WebSite",
+    "@id": "{{site domain}}/#website",
+    "url": "{{site domain}}/",
+    "name": "{{site name}}",
+    "publisher": { "@id": "{{site domain}}/#organization" }
+  }
+]

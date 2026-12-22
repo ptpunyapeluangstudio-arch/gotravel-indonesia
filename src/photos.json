@@ -1,0 +1,222 @@
+{
+ "hero": {
+  "caption": "",
+  "alt": "",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "borobudur": {
+  "caption": "Borobudur, Java",
+  "alt": "Illustration: Bell-shaped stupas at Borobudur",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "prambanan": {
+  "caption": "Prambanan, Java",
+  "alt": "Illustration: Hindu towers of Prambanan",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "bromo": {
+  "caption": "Mount Bromo, Java",
+  "alt": "Illustration: Smoking crater of Mount Bromo",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "ijen": {
+  "caption": "Ijen crater, Java",
+  "alt": "Illustration: Turquoise crater lake of Ijen",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tumpak": {
+  "caption": "Tumpak Sewu, Java",
+  "alt": "Illustration: Waterfall in a green gorge",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "yogya": {
+  "caption": "Taman Sari, Yogyakarta",
+  "alt": "Illustration: Pools and gate of the Taman Sari water palace",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "rice": {
+  "caption": "Jatiluwih, Bali",
+  "alt": "Illustration: Rice terraces in Bali",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "ulundanu": {
+  "caption": "Ulun Danu Beratan, Bali",
+  "alt": "Illustration: Temple on Lake Beratan",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "balidance": {
+  "caption": "Temple gate, Bali",
+  "alt": "Illustration: Balinese split temple gate",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "penida": {
+  "caption": "Nusa Penida, Bali",
+  "alt": "Illustration: Steep green cliff above a blue bay on Nusa Penida",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "rinjani": {
+  "caption": "Mount Rinjani, Lombok",
+  "alt": "Illustration: Crater lake below the summit of Rinjani",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "lombokbeach": {
+  "caption": "South coast, Lombok",
+  "alt": "Illustration: White bay and green hills in south Lombok",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "sasak": {
+  "caption": "Sade village, Lombok",
+  "alt": "Illustration: Thatched Sasak houses in Sade, Lombok",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "padar": {
+  "caption": "Padar Island, Komodo",
+  "alt": "Illustration: Hills and bays seen from Padar Island",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "komodo": {
+  "caption": "Komodo dragon",
+  "alt": "Illustration: Komodo dragon on a dry hillside",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "pinkbeach": {
+  "caption": "Pink Beach, Komodo",
+  "alt": "Illustration: Pink sand and clear water in Komodo National Park",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "phinisi": {
+  "caption": "Boat near Labuan Bajo, Flores",
+  "alt": "Illustration: Wooden sailing boat near Labuan Bajo",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "kelimutu": {
+  "caption": "Kelimutu, Flores",
+  "alt": "Illustration: Coloured crater lakes of Kelimutu",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "wayag": {
+  "caption": "Island lagoons, Raja Ampat",
+  "alt": "Illustration: Limestone islands in Raja Ampat",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "piaynemo": {
+  "caption": "Piaynemo, Raja Ampat",
+  "alt": "Illustration: Viewpoint above the lagoon of Piaynemo",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "reef": {
+  "caption": "Coral reef, Raja Ampat",
+  "alt": "Illustration: Coral reef with fish in Raja Ampat",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ }
+}
