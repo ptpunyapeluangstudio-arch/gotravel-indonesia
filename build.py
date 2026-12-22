@@ -8,6 +8,7 @@ src/pages/*.html  one file per page: "key: value" lines, a blank line, then HTML
 src/tours/*.md    one file per tour, see the README for the format
 src/shared/*.html blocks used on more than one page
 src/site.json     name, domain and contact details
+src/fleet.json    rental cars and motorbikes
 src/photos.json   caption, alt text and size of every photo
 """
 import json
@@ -22,7 +23,7 @@ INFO = json.loads((SRC / 'site.json').read_text())
 SITE = INFO['domain']
 BASE = urlsplit(SITE).path  # '/gotravel-indonesia' on GitHub Pages, empty on an own domain
 WHATSAPP = f"https://wa.me/{INFO['whatsapp']}"
-VERSION = '1'  # raise after every change to the CSS, JS or icons
+VERSION = '2'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'java': 'Java',
@@ -32,6 +33,7 @@ REGIONS = {
     'combination': 'Island combinations',
 }
 MEALS = {'B': 'Breakfast', 'L': 'Lunch', 'D': 'Dinner'}
+FLEET = json.loads((SRC / 'fleet.json').read_text())
 PHOTOS = json.loads((SRC / 'photos.json').read_text())
 
 
@@ -112,6 +114,25 @@ def tour_list(region):
                    for t in TOURS if t['region'] == region)
 
 
+def fleet(names):
+    """Vehicles by id, or every vehicle of one type."""
+    names = names.split()
+    cards = ''
+    for v in FLEET:
+        if v['id'] in names or v['type'] in names:
+            ask = f'{WHATSAPP}?text=' + quote(f"Hello, I would like to rent a {v['name']}.")
+            cards += f'''<li class="card">
+  <img src="/assets/img/fleet/{v['id']}.webp" width="480" height="300" alt="{escape(v['name'])}" loading="lazy" decoding="async">
+  <div class="card-body">
+    <h3><a class="notranslate" href="{escape(ask)}">{escape(v['name'])}</a></h3>
+    <p>{escape(v['text'])}</p>
+    <p class="card-ask">{icon('b-whatsapp')} Ask for a price</p>
+  </div>
+</li>
+'''
+    return cards
+
+
 def article_card(url, name, title, text):
     return f'''<li class="card">
   {photo(name, '(min-width: 1000px) 380px, (min-width: 640px) 46vw, 92vw')}
@@ -138,6 +159,7 @@ COMPONENTS = {
     'icon': icon,
     'photo': lambda arg: photo(*arg.split('|')),
     'figures': figures,
+    'fleet': fleet,
     'region_tours': region_tours,
     'picked_tours': picked_tours,
     'tour_list': tour_list,

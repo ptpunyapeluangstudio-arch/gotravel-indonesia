@@ -7,7 +7,7 @@ Static website: HTML, CSS and a little JavaScript. `python3 build.py` (standard 
 - [ ] `src/site.json`: legal name, domain, WhatsApp, phone, email and address (all placeholders now)
 - [ ] `src/pages/about.html`: company story, licence and memberships
 - [ ] `src/tours/*.md`: the client's real tours
-- [ ] `docs/assets/img/photos/`: the illustrations are placeholders for the client's photos
+- [ ] `docs/assets/img/photos/`: replace the remaining illustrations with photos, and confirm the right to use every photo
 - [ ] `docs/assets/img/`: `logo.svg`, `favicon.png`, `apple-touch-icon.png` and `og.jpg`
 - [ ] Social media links in the footer of `src/layout.html`
 - [ ] `src/site.json`: set `domain` to the own domain and `preview` to `false`, so search engines can index the site; also remove `X-Robots-Tag: noindex` from `docs/_headers` if you use Netlify
@@ -24,6 +24,7 @@ After changing CSS, JavaScript or icons, raise `VERSION` in `build.py` so visito
 - `src/pages/*.html`: one file per page
 - `src/shared/*.html`: blocks used on several pages
 - `src/tours/*.md`: one file per tour; the file name becomes the address
+- `src/fleet.json`: rental vehicles, with pictures in `docs/assets/img/fleet/`
 - `src/photos.json`: caption, alt text and sizes of the pictures
 
 Each day of a tour looks like this. `BLD` stands for breakfast, lunch and dinner:

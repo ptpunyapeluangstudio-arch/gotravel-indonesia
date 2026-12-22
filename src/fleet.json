@@ -1,0 +1,62 @@
+[
+ {
+  "id": "innova",
+  "name": "Toyota Kijang Innova",
+  "type": "car",
+  "text": "Room for families and luggage"
+ },
+ {
+  "id": "avanza",
+  "name": "Toyota Avanza",
+  "type": "car",
+  "text": "Practical for small groups"
+ },
+ {
+  "id": "calya",
+  "name": "Toyota Calya",
+  "type": "car",
+  "text": "Compact, with three rows of seats"
+ },
+ {
+  "id": "alphard",
+  "name": "Toyota Alphard",
+  "type": "car",
+  "text": "Extra comfort for special trips"
+ },
+ {
+  "id": "voxy",
+  "name": "Toyota Voxy",
+  "type": "car",
+  "text": "Spacious, with sliding doors"
+ },
+ {
+  "id": "adv",
+  "name": "Honda ADV",
+  "type": "motorbike",
+  "text": "Sturdy scooter for longer rides"
+ },
+ {
+  "id": "pcx",
+  "name": "Honda PCX",
+  "type": "motorbike",
+  "text": "Relaxed seat for two"
+ },
+ {
+  "id": "nmax",
+  "name": "Yamaha NMAX",
+  "type": "motorbike",
+  "text": "Comfortable on the open road"
+ },
+ {
+  "id": "vario",
+  "name": "Honda Vario",
+  "type": "motorbike",
+  "text": "Easy for town and coast"
+ },
+ {
+  "id": "beat",
+  "name": "Honda BeAT",
+  "type": "motorbike",
+  "text": "Light and simple to ride"
+ }
+]

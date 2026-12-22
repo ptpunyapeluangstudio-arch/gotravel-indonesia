@@ -1,11 +1,12 @@
 {
  "hero": {
   "caption": "",
-  "alt": "",
+  "alt": "Turquoise bay, sandy beach and green hills on the south coast of Lombok",
   "w": 1600,
-  "h": 1066,
+  "h": 1008,
   "widths": [
    800,
+   1200,
    1600
   ]
  },
@@ -121,9 +122,9 @@
  },
  "lombokbeach": {
   "caption": "South coast, Lombok",
-  "alt": "Illustration: White bay and green hills in south Lombok",
+  "alt": "Curved sandy beach and turquoise water below a steep hill in Lombok",
   "w": 800,
-  "h": 533,
+  "h": 600,
   "widths": [
    400,
    800
@@ -131,12 +132,12 @@
  },
  "sasak": {
   "caption": "Sade village, Lombok",
-  "alt": "Illustration: Thatched Sasak houses in Sade, Lombok",
-  "w": 800,
-  "h": 533,
+  "alt": "Thatched rice barn and weaving stalls in the Sasak village of Sade",
+  "w": 678,
+  "h": 452,
   "widths": [
    400,
-   800
+   678
   ]
  },
  "padar": {
@@ -212,6 +213,86 @@
  "reef": {
   "caption": "Coral reef, Raja Ampat",
   "alt": "Illustration: Coral reef with fish in Raja Ampat",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tangkuban-perahu": {
+  "caption": "Tangkuban Perahu, West Java",
+  "alt": "Grey crater of Tangkuban Perahu with a pale lake and a wooden fence",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "dieng": {
+  "caption": "Telaga Warna, Dieng",
+  "alt": "Turquoise Telaga Warna lake on the Dieng Plateau at sunrise",
+  "w": 800,
+  "h": 600,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "highland-town": {
+  "caption": "Highland town, West Java",
+  "alt": "Red-roofed houses and tree ferns below green mountains",
+  "w": 800,
+  "h": 450,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "pine-forest": {
+  "caption": "Pine forest, Lembang",
+  "alt": "Lit footbridge between tall pine trees at dusk",
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ]
+ },
+ "situ-patenggang": {
+  "caption": "Situ Patenggang, Ciwidey",
+  "alt": "Ship-shaped restaurant among tea fields beside a lake",
+  "w": 677,
+  "h": 453,
+  "widths": [
+   400,
+   677
+  ]
+ },
+ "tea-fields": {
+  "caption": "Tea fields near Bandung",
+  "alt": "Bright green tea fields below wooded hills in morning light",
+  "w": 800,
+  "h": 534,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "merese": {
+  "caption": "Merese Hill, Lombok",
+  "alt": "Grassy hills and white bays near Mandalika, seen from the air",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tiu-kelep": {
+  "caption": "Tiu Kelep waterfall, Lombok",
+  "alt": "Tiu Kelep waterfall in green forest below Rinjani",
   "w": 800,
   "h": 533,
   "widths": [
