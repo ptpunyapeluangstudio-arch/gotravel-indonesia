@@ -4,7 +4,7 @@ nights: 11
 region: combination
 islands: Bali, Lombok, Komodo
 route: Ubud, Nusa Penida, Kuta Lombok, Labuan Bajo
-photo: phinisi
+photo: penida
 photos: penida, lombokbeach, padar
 summary: From rice fields to dragons, with beaches in between.
 intro: A journey east from island to island, ending on a boat in Komodo National Park.

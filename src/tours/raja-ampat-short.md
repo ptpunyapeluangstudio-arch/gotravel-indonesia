@@ -3,7 +3,7 @@ days: 5
 nights: 4
 region: raja-ampat
 route: Sorong, Waisai, Sorong
-photo: reef
+photo: piaynemo
 photos: reef, wayag, piaynemo
 summary: The reefs and islands of Raja Ampat for travellers with less time.
 intro: A shorter stay near Waisai with two full days on the water.

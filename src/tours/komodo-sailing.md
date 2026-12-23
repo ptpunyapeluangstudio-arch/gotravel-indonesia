@@ -3,7 +3,7 @@ days: 4
 nights: 3
 region: lombok-komodo
 route: Labuan Bajo, Padar, Komodo, Labuan Bajo
-photo: padar
+photo: komodo
 photos: padar, komodo, pinkbeach
 summary: Dragons, pink sand and the view from Padar, on a boat from Labuan Bajo.
 intro: Live on a wooden boat and wake up in a different bay each morning.

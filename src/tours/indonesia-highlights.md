@@ -4,7 +4,7 @@ nights: 13
 region: combination
 islands: Java, Bali, Flores
 route: Yogyakarta, Bromo, Ubud, Labuan Bajo
-photo: kelimutu
+photo: komodo
 photos: borobudur, rice, komodo
 summary: Two weeks from the temples of Java to the dragons of Komodo and the lakes of Flores.
 intro: Three very different islands in one trip, with flights to save time.

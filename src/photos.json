@@ -101,8 +101,8 @@
   ]
  },
  "penida": {
-  "caption": "Nusa Penida, Bali",
-  "alt": "Illustration: Steep green cliff above a blue bay on Nusa Penida",
+  "caption": "Kelingking, Nusa Penida",
+  "alt": "Kelingking cliff with a white beach and blue sea on Nusa Penida",
   "w": 800,
   "h": 533,
   "widths": [
@@ -151,8 +151,8 @@
   ]
  },
  "komodo": {
-  "caption": "Komodo dragon",
-  "alt": "Illustration: Komodo dragon on a dry hillside",
+  "caption": "Komodo dragons, Komodo National Park",
+  "alt": "Two Komodo dragons wrestling on a grassy hill above the sea",
   "w": 800,
   "h": 533,
   "widths": [
@@ -202,12 +202,12 @@
  },
  "piaynemo": {
   "caption": "Piaynemo, Raja Ampat",
-  "alt": "Illustration: Viewpoint above the lagoon of Piaynemo",
-  "w": 800,
-  "h": 533,
+  "alt": "Boats between small green limestone islands in the turquoise lagoon of Piaynemo",
+  "w": 670,
+  "h": 458,
   "widths": [
    400,
-   800
+   670
   ]
  },
  "reef": {
