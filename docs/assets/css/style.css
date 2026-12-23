@@ -356,6 +356,12 @@ main:has(> .section-dark:last-child) + .site-footer .plan { padding-top: 3rem; }
 .site-footer nav a:hover, address a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .copyright { margin: 0; font-size: .9063rem; }
 
+/* Gallery: centre rows that are not full */
+@media (min-width: 640px) {
+  .photo-grid-center { display: flex; flex-wrap: wrap; justify-content: center; }
+  .photo-grid-center > li { width: calc((100% - 3 * 1rem) / 4); }
+}
+
 /* ---------- Phones ---------- */
 @media (max-width: 479px) {
   /* Only offer the other language, so the logo keeps its space */

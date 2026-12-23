@@ -23,7 +23,7 @@ INFO = json.loads((SRC / 'site.json').read_text())
 SITE = INFO['domain']
 BASE = urlsplit(SITE).path  # '/gotravel-indonesia' on GitHub Pages, empty on an own domain
 WHATSAPP = f"https://wa.me/{INFO['whatsapp']}"
-VERSION = '3'  # raise after every change to the CSS, JS or icons
+VERSION = '4'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'java': 'Java',
@@ -86,6 +86,11 @@ def figures(names):
     sizes = '(min-width: 900px) 280px, (min-width: 640px) 30vw, 45vw'
     return ''.join(f'<li><figure>{photo(n, sizes)}<figcaption>{escape(PHOTOS[n]["caption"])}</figcaption></figure></li>\n'
                    for n in names.split())
+
+
+def gallery(names):
+    """Like figures, but leaves out the placeholder illustrations until a photo replaces them."""
+    return figures(' '.join(n for n in names.split() if not PHOTOS[n]['alt'].startswith('Illustration:')))
 
 
 def tour_card(tour):
@@ -188,6 +193,7 @@ COMPONENTS = {
     'icon': icon,
     'photo': lambda arg: photo(*arg.split('|')),
     'figures': figures,
+    'gallery': gallery,
     'fleet': fleet,
     'rental_options': rental_options,
     'region_tours': region_tours,
