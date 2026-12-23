@@ -3,19 +3,24 @@
   "id": "innova",
   "name": "Toyota Kijang Innova",
   "type": "car",
-  "text": "Room for families and luggage"
+  "text": "7 seats, premium MPV",
+  "price": 700000,
+  "price_with_driver": 1200000
  },
  {
   "id": "avanza",
   "name": "Toyota Avanza",
   "type": "car",
-  "text": "Practical for small groups"
+  "text": "7 seats, MPV",
+  "price": 450000,
+  "price_with_driver": 900000
  },
  {
   "id": "calya",
   "name": "Toyota Calya",
   "type": "car",
-  "text": "Compact, with three rows of seats"
+  "text": "7 seats, MPV",
+  "price": 400000
  },
  {
   "id": "alphard",
@@ -33,30 +38,35 @@
   "id": "adv",
   "name": "Honda ADV",
   "type": "motorbike",
-  "text": "Sturdy scooter for longer rides"
+  "text": "Automatic, strong on hills",
+  "price": 200000
  },
  {
   "id": "pcx",
   "name": "Honda PCX",
   "type": "motorbike",
-  "text": "Relaxed seat for two"
+  "text": "Automatic, comfortable on long rides",
+  "price": 180000
  },
  {
   "id": "nmax",
   "name": "Yamaha NMAX",
   "type": "motorbike",
-  "text": "Comfortable on the open road"
+  "text": "Automatic, comfortable on long rides",
+  "price": 180000
  },
  {
   "id": "vario",
   "name": "Honda Vario",
   "type": "motorbike",
-  "text": "Easy for town and coast"
+  "text": "Automatic",
+  "price": 150000
  },
  {
   "id": "beat",
   "name": "Honda BeAT",
   "type": "motorbike",
-  "text": "Light and simple to ride"
+  "text": "Automatic, light on fuel",
+  "price": 150000
  }
 ]

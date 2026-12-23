@@ -23,7 +23,7 @@ INFO = json.loads((SRC / 'site.json').read_text())
 SITE = INFO['domain']
 BASE = urlsplit(SITE).path  # '/gotravel-indonesia' on GitHub Pages, empty on an own domain
 WHATSAPP = f"https://wa.me/{INFO['whatsapp']}"
-VERSION = '2'  # raise after every change to the CSS, JS or icons
+VERSION = '3'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'java': 'Java',
@@ -114,6 +114,21 @@ def tour_list(region):
                    for t in TOURS if t['region'] == region)
 
 
+def rupiah(amount):
+    return f'Rp&nbsp;{amount:,}'
+
+
+def rates(vehicle):
+    """(label, price per day) for every way to rent this vehicle."""
+    if 'price' not in vehicle:
+        return []
+    label = 'Self-drive' if vehicle['type'] == 'car' else 'Per day'
+    found = [(label, vehicle['price'])]
+    if 'price_with_driver' in vehicle:
+        found.append(('With driver', vehicle['price_with_driver']))
+    return found
+
+
 def fleet(names):
     """Vehicles by id, or every vehicle of one type."""
     names = names.split()
@@ -121,16 +136,30 @@ def fleet(names):
     for v in FLEET:
         if v['id'] in names or v['type'] in names:
             ask = f'{WHATSAPP}?text=' + quote(f"Hello, I would like to rent a {v['name']}.")
+            prices = ''.join(f'<div><dt>{label}</dt><dd>{rupiah(price)}{" / day" if v["type"] == "car" else ""}</dd></div>'
+                             for label, price in rates(v))
+            prices = f'<dl class="rates">{prices}</dl>' if prices else '<p class="rates">Price on request</p>'
             cards += f'''<li class="card">
   <img src="/assets/img/fleet/{v['id']}.webp" width="480" height="300" alt="{escape(v['name'])}" loading="lazy" decoding="async">
   <div class="card-body">
     <h3><a class="notranslate" href="{escape(ask)}">{escape(v['name'])}</a></h3>
     <p>{escape(v['text'])}</p>
-    <p class="card-ask">{icon('b-whatsapp')} Ask for a price</p>
+    {prices}
+    <p class="card-ask">{icon('b-whatsapp')} Book on WhatsApp</p>
   </div>
 </li>
 '''
     return cards
+
+
+def rental_options(_):
+    """Choices in the price calculator: every vehicle with a price."""
+    html = ''
+    for v in FLEET:
+        for label, price in rates(v):
+            name = v['name'] + (f', {label.lower()}' if v['type'] == 'car' else '')
+            html += f'<option data-price="{price}">{escape(name)}</option>\n'
+    return html
 
 
 def article_card(url, name, title, text):
@@ -160,6 +189,7 @@ COMPONENTS = {
     'photo': lambda arg: photo(*arg.split('|')),
     'figures': figures,
     'fleet': fleet,
+    'rental_options': rental_options,
     'region_tours': region_tours,
     'picked_tours': picked_tours,
     'tour_list': tour_list,

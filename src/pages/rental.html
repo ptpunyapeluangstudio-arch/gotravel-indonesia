@@ -1,10 +1,10 @@
 url: /rental/
 title: Rental
 seo_title: Car and Motorbike Rental
-description: Rent a car or motorbike for your trip: Innova, Avanza, Calya, Alphard, Voxy, NMAX, PCX, ADV, Vario and BeAT. Ask for a price on WhatsApp.
+description: Rent a car or motorbike for your trip: Innova, Avanza, Calya, Alphard, Voxy, NMAX, PCX, ADV, Vario and BeAT. See prices per day.
 eyebrow: Cars and motorbikes
 heading: Rent a Car or Motorbike
-lead: Choose a vehicle, send us your dates and place, and we reply with the price and conditions.
+lead: Drive yourself, book a car with a driver, or explore by scooter. We bring the vehicle to the airport, your hotel or the harbour.
 photo: situ-patenggang
 
 <section class="section" id="cars">
@@ -20,5 +20,38 @@ photo: situ-patenggang
     <ul class="cards fleet">
 {{fleet motorbike}}    </ul>
     <p class="small center">Pictures show the model. The colour and year of your vehicle may be different.</p>
+  </div>
+</section>
+<section class="section" id="estimate">
+  <div class="container contact">
+    <form class="contact-form" action="{{whatsapp}}" method="get" data-whatsapp-form data-estimate>
+      <h2>Estimate Your Price</h2>
+      <div class="field"><label for="vehicle">Vehicle</label>
+        <select id="vehicle" data-label="Vehicle">
+{{rental_options}}        </select>
+      </div>
+      <div class="field-pair">
+        <div class="field"><label for="start">Pick-up date</label><input id="start" type="date" data-label="Pick-up date"></div>
+        <div class="field"><label for="days">Number of days</label><input id="days" type="number" min="1" max="30" value="1" data-label="Days" required></div>
+      </div>
+      <div class="field"><label for="airport">Airport transfer</label>
+        <select id="airport" data-label="Airport transfer"><option>No</option><option>Yes, please tell me the price</option></select>
+      </div>
+      <p class="estimate" aria-live="polite">Estimated total <output class="notranslate" for="vehicle days"></output></p>
+      <input type="hidden" data-label="Estimated total">
+      <button class="btn" type="submit">{{icon b-whatsapp}} Continue on WhatsApp</button>
+    </form>
+    <div class="contact-info">
+      <h2>Good to Know</h2>
+      <ul class="checks">
+        <li>{{icon i-check}} Vehicle delivered to the airport, your hotel or the harbour</li>
+        <li>{{icon i-check}} Prices with a driver already include the driver</li>
+        <li>{{icon i-check}} Self-drive car: valid ID card (KTP) and driving licence (SIM A)</li>
+        <li>{{icon i-check}} Motorbike: valid ID card (KTP) and motorbike licence (SIM C)</li>
+        <li>{{icon i-check}} A 30% deposit confirms your booking, by bank transfer or QRIS</li>
+        <li>{{icon i-check}} Pay the rest on arrival, in cash or by transfer</li>
+        <li>{{icon i-check}} The price of an airport transfer depends on your destination</li>
+      </ul>
+    </div>
   </div>
 </section>

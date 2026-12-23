@@ -27,6 +27,20 @@ new IntersectionObserver(([entry]) => {
 // Tour pages: print, or save as PDF from the print dialog
 document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 
+// Rental page: price per day times the number of days
+const estimate = document.querySelector('[data-estimate]');
+if (estimate) {
+  const update = () => {
+    const days = Math.min(30, Math.max(1, Math.round(Number(estimate.querySelector('#days').value)) || 1));
+    const { price } = estimate.querySelector('#vehicle').selectedOptions[0].dataset;
+    const total = `Rp ${(price * days).toLocaleString('en-US')}`;
+    estimate.querySelector('output').textContent = total;
+    estimate.querySelector('[data-label="Estimated total"]').value = total;
+  };
+  estimate.addEventListener('input', update);
+  update();
+}
+
 // Contact form: join all fields into one WhatsApp message
 document.querySelector('[data-whatsapp-form]')?.addEventListener('submit', (event) => {
   event.preventDefault();
