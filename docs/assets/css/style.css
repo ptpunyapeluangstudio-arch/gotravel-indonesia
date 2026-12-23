@@ -160,7 +160,7 @@ font { background: none !important; box-shadow: none !important; }
 .banner-grid { display: grid; gap: 1.5rem; align-items: center; }
 .banner h1 { margin-bottom: 1rem; }
 .banner .lead { max-width: 34rem; margin: 0; }
-.crumbs { display: flex; flex-wrap: wrap; margin: 0 0 1.5rem; padding: 0; font-size: .9375rem; list-style: none; }
+.crumbs { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0 0 1.5rem; padding: 0; font-size: .9375rem; list-style: none; }
 .crumbs li + li::before { content: "/"; margin-inline: .5rem; color: #8499b0; }
 .crumbs a { color: var(--blue); }
 .jump { position: sticky; top: 76px; z-index: 5; background: var(--white); border-block: 1px solid var(--line); }
@@ -360,10 +360,35 @@ main:has(> .section-dark:last-child) + .site-footer .plan { padding-top: 3rem; }
 @media (min-width: 640px) {
   .photo-grid-center { display: flex; flex-wrap: wrap; justify-content: center; }
   .photo-grid-center > li { width: calc((100% - 3 * 1rem) / 4); }
+  .photo-grid-3.photo-grid-center > li { width: calc((100% - 2 * 1rem) / 3); }
 }
+
+/* Cards: centre rows that are not full */
+@media (min-width: 640px) {
+  .cards { display: flex; flex-wrap: wrap; justify-content: center; }
+  .cards > li { width: calc((100% - 1.5rem) / 2); }
+}
+@media (min-width: 1100px) {
+  .cards:not(.cards-2) > li { width: calc((100% - 3rem) / 3); }
+}
+
+@media (min-width: 1100px) {
+  .highlights:has(> :last-child:nth-child(3)) { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Highlights that have no photo yet */
+.highlight:not(:has(img)) { align-self: stretch; display: flex; flex-direction: column; justify-content: center; padding: 1.5rem; border-radius: var(--radius); background: var(--sky); }
+.highlight:not(:has(img)) h3 { margin-top: 0; }
+.facts div:first-child { border-top: 0; }
+
+/* Comfortable touch targets */
+.crumbs a, .link-list a, address a, .contact-list a { display: inline-block; padding-block: .3rem; }
 
 /* ---------- Phones ---------- */
 @media (max-width: 479px) {
+  .jump { position: static; }
+  .jump ul { flex-wrap: wrap; justify-content: center; overflow: visible; }
+
   /* Only offer the other language, so the logo keeps its space */
   .lang button { min-width: 42px; height: 42px; }
   .lang button[aria-pressed="true"] { display: none; }

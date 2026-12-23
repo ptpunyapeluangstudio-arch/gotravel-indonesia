@@ -7,7 +7,7 @@ Static website: HTML, CSS and a little JavaScript. `python3 build.py` (standard 
 - [ ] `src/site.json`: legal name, domain, WhatsApp, phone, email and address (all placeholders now)
 - [ ] `src/pages/about.html`: company story, licence and memberships
 - [ ] `src/tours/*.md`: the client's real tours
-- [ ] `docs/assets/img/photos/`: replace the remaining illustrations with photos, and confirm the right to use every photo
+- [ ] `docs/assets/img/photos/`: add the missing photos (entries in `src/photos.json` whose alt text starts with "Illustration:" are hidden), and confirm the right to use every photo
 - [ ] `docs/assets/img/`: `logo.svg`, `favicon.png`, `apple-touch-icon.png` and `og.jpg`
 - [ ] Social media links in the footer of `src/layout.html`
 - [ ] `src/site.json`: set `domain` to the own domain and `preview` to `false`, so search engines can index the site; also remove `X-Robots-Tag: noindex` from `docs/_headers` if you use Netlify

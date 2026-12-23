@@ -4,7 +4,7 @@ nights: 3
 region: bali
 route: Ubud, Jatiluwih, Lake Beratan
 photo: ulundanu
-photos: rice, ulundanu, balidance
+photos: ulundanu, penida
 summary: Rice terraces, lake temples and dance around Ubud.
 intro: A relaxed introduction to Bali from one base in Ubud.
 highlights: A walk through the Jatiluwih rice terraces; Ulun Danu temple on Lake Beratan; An evening of Balinese dance; Free time in Ubud

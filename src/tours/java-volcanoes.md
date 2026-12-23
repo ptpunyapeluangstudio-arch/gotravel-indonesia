@@ -5,7 +5,7 @@ region: java
 note: Bromo and Ijen are active volcanoes. Access can change at short notice.
 route: Malang, Tumpak Sewu, Bromo, Ijen, Banyuwangi
 photo: bromo
-photos: bromo, ijen, tumpak
+photos: bromo, tangkuban-perahu, dieng
 summary: Waterfalls, sunrise over Bromo and the turquoise lake of Ijen.
 intro: A journey through the wild side of Java, ending at the ferry port for Bali.
 highlights: Tumpak Sewu waterfall; First light over Bromo; The crater lake of Ijen; An easy onward link to Bali

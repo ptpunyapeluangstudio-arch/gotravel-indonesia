@@ -4,7 +4,7 @@ nights: 5
 region: bali
 route: Ubud, Nusa Penida, Sanur
 photo: penida
-photos: penida, rice, balidance
+photos: penida, ulundanu
 summary: Green inland Bali and the high cliffs of Nusa Penida.
 intro: Culture first, then the coast. Two nights on Nusa Penida give you time at the viewpoints after the day visitors leave.
 highlights: Two nights on Nusa Penida; The Kelingking viewpoint; Rice fields and temples around Ubud; Snorkelling from a local boat

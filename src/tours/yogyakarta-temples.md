@@ -4,7 +4,7 @@ nights: 2
 region: java
 route: Yogyakarta, Borobudur, Prambanan
 photo: prambanan
-photos: borobudur, prambanan, yogya
+photos: prambanan, dieng, bromo
 summary: Two great temples and the royal city of Yogyakarta in one long weekend.
 intro: A short first taste of Java. You stay in one city and visit the temples on easy day trips.
 highlights: Borobudur and its stone reliefs; Prambanan in the late afternoon; The water palace of Taman Sari; Batik and street food in the old city

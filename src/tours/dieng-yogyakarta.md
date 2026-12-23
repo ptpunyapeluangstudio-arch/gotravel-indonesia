@@ -4,7 +4,7 @@ nights: 3
 region: java
 route: Yogyakarta, Dieng, Borobudur, Yogyakarta
 photo: dieng
-photos: dieng, borobudur, prambanan
+photos: dieng, prambanan, highland-town
 summary: Coloured lakes and a highland sunrise, with Borobudur on the way.
 intro: Go up to the cool Dieng Plateau for a night, then come down to the temples near Yogyakarta.
 highlights: The coloured lake of Telaga Warna; Sunrise in the highlands; Small old Hindu temples; Borobudur

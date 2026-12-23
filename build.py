@@ -23,7 +23,7 @@ INFO = json.loads((SRC / 'site.json').read_text())
 SITE = INFO['domain']
 BASE = urlsplit(SITE).path  # '/gotravel-indonesia' on GitHub Pages, empty on an own domain
 WHATSAPP = f"https://wa.me/{INFO['whatsapp']}"
-VERSION = '4'  # raise after every change to the CSS, JS or icons
+VERSION = '7'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'java': 'Java',
@@ -35,6 +35,8 @@ REGIONS = {
 MEALS = {'B': 'Breakfast', 'L': 'Lunch', 'D': 'Dinner'}
 FLEET = json.loads((SRC / 'fleet.json').read_text())
 PHOTOS = json.loads((SRC / 'photos.json').read_text())
+# Placeholder drawings stay hidden until a real photo replaces them
+HIDDEN = {name for name, p in PHOTOS.items() if p['alt'].startswith('Illustration:')}
 
 
 # ---------- Content ----------
@@ -73,6 +75,8 @@ def icon(name):
 
 
 def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
+    if name in HIDDEN:
+        return ''
     p = PHOTOS[name]
     base = f'/assets/img/photos/{name}'
     srcset = ', '.join(f'{base}-{w}.webp {w}w' for w in p['widths'])
@@ -85,12 +89,7 @@ def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
 def figures(names):
     sizes = '(min-width: 900px) 280px, (min-width: 640px) 30vw, 45vw'
     return ''.join(f'<li><figure>{photo(n, sizes)}<figcaption>{escape(PHOTOS[n]["caption"])}</figcaption></figure></li>\n'
-                   for n in names.split())
-
-
-def gallery(names):
-    """Like figures, but leaves out the placeholder illustrations until a photo replaces them."""
-    return figures(' '.join(n for n in names.split() if not PHOTOS[n]['alt'].startswith('Illustration:')))
+                   for n in names.split() if n not in HIDDEN)
 
 
 def tour_card(tour):
@@ -193,7 +192,6 @@ COMPONENTS = {
     'icon': icon,
     'photo': lambda arg: photo(*arg.split('|')),
     'figures': figures,
-    'gallery': gallery,
     'fleet': fleet,
     'rental_options': rental_options,
     'region_tours': region_tours,
@@ -259,6 +257,21 @@ def related(tour):
     return others[:3]
 
 
+def region_photos(tour):
+    """The photo strip of a tour page, left out when only the banner photo is available."""
+    names = [n for n in tour['photos'] if n not in HIDDEN]
+    if not names or names == [tour['photo']]:
+        return ''
+    return f'''<section class="section section-white no-print">
+  <div class="container">
+    <h2 class="center">Pictures from the region</h2>
+    <ul class="photo-grid photo-grid-3 photo-grid-center">
+{figures(' '.join(names))}    </ul>
+  </div>
+</section>
+'''
+
+
 def tour_page(tour):
     region = tour['region']
     region_url = '/island-combinations/' if region == 'combination' else f'/destinations/{region}/'
@@ -296,14 +309,7 @@ def tour_page(tour):
     <button class="text-button" type="button" data-print>{icon("i-download")} Print or save as PDF</button>
   </aside>
 </div>
-<section class="section section-white no-print">
-  <div class="container">
-    <h2 class="center">Pictures from the region</h2>
-    <ul class="photo-grid photo-grid-3">
-{figures(' '.join(tour['photos']))}    </ul>
-  </div>
-</section>
-<section class="section no-print">
+{region_photos(tour)}<section class="section no-print">
   <div class="container">
     <h2 class="center">You may also like</h2>
     <ul class="cards">
