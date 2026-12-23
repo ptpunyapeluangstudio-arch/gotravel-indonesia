@@ -22,12 +22,12 @@
  },
  "prambanan": {
   "caption": "Prambanan, Java",
-  "alt": "Illustration: Hindu towers of Prambanan",
-  "w": 800,
-  "h": 533,
+  "alt": "Stone towers of the Prambanan temples under a blue sky",
+  "w": 550,
+  "h": 367,
   "widths": [
    400,
-   800
+   550
   ]
  },
  "bromo": {
@@ -82,12 +82,12 @@
  },
  "ulundanu": {
   "caption": "Ulun Danu Beratan, Bali",
-  "alt": "Illustration: Temple on Lake Beratan",
-  "w": 800,
-  "h": 533,
+  "alt": "Ulun Danu temple with its tall thatched tower on Lake Beratan at sunset",
+  "w": 739,
+  "h": 415,
   "widths": [
    400,
-   800
+   739
   ]
  },
  "balidance": {
@@ -112,12 +112,12 @@
  },
  "rinjani": {
   "caption": "Mount Rinjani, Lombok",
-  "alt": "Illustration: Crater lake below the summit of Rinjani",
-  "w": 800,
-  "h": 533,
+  "alt": "Turquoise crater lake and a small volcanic cone below the summit of Rinjani",
+  "w": 679,
+  "h": 452,
   "widths": [
    400,
-   800
+   679
   ]
  },
  "lombokbeach": {
