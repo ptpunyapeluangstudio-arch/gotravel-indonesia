@@ -4,8 +4,8 @@ nights: 9
 region: combination
 islands: Java, Bali
 route: Yogyakarta, Borobudur, Bromo, Ijen, Ubud, Sanur
-photo: borobudur
-photos: prambanan, bromo, rice
+photo: bromo
+photos: prambanan, borobudur, penida
 summary: Temples, volcanoes and rice fields on one route from Yogyakarta to Bali.
 intro: The classic first journey through Indonesia, by train, car and ferry.
 highlights: Borobudur and Prambanan; Sunrise at Bromo; The crater of Ijen; Rice terraces and temples in Bali
